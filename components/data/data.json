@@ -1,0 +1,240 @@
+{
+  "common": {
+    "Topbar": {
+      "hours": "Mon - Sat : 9:00 AM - 5:00 PM",
+      "phone_label": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email_label": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "YouTube", "href": "https://youtube.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" }
+      ]
+    },
+    "Header": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "Structiva",
+      "name": "STRUCTIVA",
+      "tagline": "SENIOR SECONDARY SCHOOL",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About", "href": "#about" },
+        { "name": "Academics", "href": "#academics" },
+        { "name": "Achievements", "href": "#achievements" },
+        { "name": "Gallery", "href": "#gallery" },
+        { "name": "Contact", "href": "#contact" }
+      ],
+      "menu_open": "Open menu",
+      "menu_close": "Close menu"
+    },
+    "Footer": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "Structiva",
+      "name": "STRUCTIVA",
+      "tagline": "Senior Secondary School",
+      "links_title": "Quick Links",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Academics", "href": "#academics" },
+        { "name": "Facilities", "href": "#facilities" },
+        { "name": "Achievements", "href": "#achievements" },
+        { "name": "Gallery", "href": "#gallery" },
+        { "name": "Admission", "href": "#admission" }
+      ],
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "YouTube", "href": "https://youtube.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" }
+      ],
+      "contact_title": "Contact Us",
+      "address_label": "123 Education Lane, New York, NY 10001",
+      "phone_label": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email_label": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": { "name": "Lestow", "href": "https://lestow.com/" }
+    },
+    "BackToTop": { "aria_label": "Back to top" }
+  },
+  "categories": {
+    "Education": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "Structiva Senior Secondary School",
+                "description": "Structiva Senior Secondary School nurtures curiosity, character, and a bright future."
+              },
+              "components": [
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "StatsSection", "component": "Stats" },
+                { "key": "ProgramsSection", "component": "Programs" },
+                { "key": "AchievementsSection", "component": "Achievements" },
+                { "key": "GallerySection", "component": "Gallery" },
+                { "key": "LifeSection", "component": "StudentLife" },
+                { "key": "ContactSection", "component": "Contact" },
+                { "key": "AdmissionSection", "component": "Admission" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "autoplay_ms": 4500,
+              "slides": [
+                {
+                  "eyebrow": "Welcome to",
+                  "title": "STRUCTIVA",
+                  "subtitle": "Senior Secondary School",
+                  "tagline": "Nurturing Curiosity  |  Building Character  |  Shaping Future",
+                  "button_text": "Apply for Admission",
+                  "button_href": "#admission",
+                  "image": "/img/banner1.webp",
+                  "image_alt": "Structiva school building"
+                },
+                {
+                  "eyebrow": "Learn with us",
+                  "title": "ACADEMICS",
+                  "subtitle": "Future-ready classrooms",
+                  "tagline": "Strong fundamentals  |  Critical thinking  |  Guided learning",
+                  "button_text": "Explore Academics",
+                  "button_href": "#academics",
+                  "image": "/img/banner2.webp",
+                  "image_alt": "Structiva students on campus"
+                },
+                {
+                  "eyebrow": "Life on campus",
+                  "title": "STUDENT LIFE",
+                  "subtitle": "Sports, clubs, and culture",
+                  "tagline": "Confidence  |  Teamwork  |  Every child grows",
+                  "button_text": "View Student Life",
+                  "button_href": "#life",
+                  "image": "/img/banner3.webp",
+                  "image_alt": "Students learning together"
+                }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "logo": "/logo/logo.webp",
+              "logo_text": "Structiva",
+              "year_label": "2025 - 2026",
+              "title": "About Our School",
+              "description": "STRUCTIVA Senior Secondary School is a vibrant learning community committed to academic excellence, value-based education and the all-round development of every child.",
+              "button_text": "Know More",
+              "button_href": "#academics",
+              "image": "/img/about.webp",
+              "image_alt": "Structiva students in school uniform"
+            },
+            "stats": {
+              "id": "stats",
+              "items": [
+                { "icon": "cap", "value": "1000+", "label": "Students" },
+                { "icon": "users", "value": "50+", "label": "Experienced Faculty" },
+                { "icon": "trophy", "value": "95%", "label": "Board Result" },
+                { "icon": "building", "value": "10+", "label": "Years of Excellence" }
+              ]
+            },
+            "programs": {
+              "academics_id": "academics",
+              "facilities_id": "facilities",
+              "academics_title": "Academics",
+              "academics_text": "A well-structured and future-ready curriculum that builds strong academic fundamentals and critical thinking.",
+              "academics_icon": "book",
+              "academics_button": "Explore Academics",
+              "academics_href": "#admission",
+              "academics_image": "/img/books.webp",
+              "academics_image_alt": "Books and a graduation cap",
+              "facilities_title": "Our Facilities",
+              "facilities_text": "A safe, modern and student-friendly campus that supports learning, creativity and overall growth.",
+              "facilities_icon": "layers",
+              "facilities_button": "View Facilities",
+              "facilities_href": "#gallery",
+              "facilities_image": "/img/court.webp",
+              "facilities_image_alt": "School sports court"
+            },
+            "achievements": {
+              "id": "achievements",
+              "title": "Our Achievements",
+              "text": "Celebrating the success and dedication of our students and faculty.",
+              "image": "/img/achive.webp",
+              "image_alt": "Gold trophy",
+              "items": [
+                { "icon": "medal", "title": "Board Toppers Every Year" },
+                { "icon": "cap", "title": "100+ Awards & Honors" },
+                { "icon": "users", "title": "State & National Level Participation" },
+                { "icon": "star", "title": "Excellence in Academics & Sports" }
+              ]
+            },
+            "gallery": {
+              "id": "gallery",
+              "title": "School Gallery",
+              "prev_aria": "Previous photo",
+              "next_aria": "Next photo",
+              "close_aria": "Close gallery",
+              "view_more_text": "View More",
+              "items": [
+                { "image": "/img/g1.webp", "image_alt": "Students studying in class" },
+                { "image": "/img/g2.webp", "image_alt": "Students in the science lab" },
+                { "image": "/img/g3.webp", "image_alt": "Students playing basketball" },
+                { "image": "/img/g4.webp", "image_alt": "Students at a cultural program" }
+              ]
+            },
+            "life": {
+              "id": "life",
+              "title_icon": "users",
+              "title": "Student Life",
+              "text": "A balanced blend of academics, co-curricular activities, sports and cultural programs for holistic development.",
+              "image": "/img/life.webp",
+              "image_alt": "Students working together on campus",
+              "items": [
+                { "icon": "culture", "label": "Culture" },
+                { "icon": "sports", "label": "Sports" },
+                { "icon": "clubs", "label": "Clubs" },
+                { "icon": "leadership", "label": "Leadership" }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "title": "Contact Us",
+              "text": "We'd love to hear from you! Get in touch for admissions, inquiries or any other information.",
+              "address": "123 Education Lane, New York, NY 10001",
+              "phone": "+100000000000",
+              "phone_href": "tel:+100000000000",
+              "email": "info@xyz.com",
+              "email_href": "mailto:info@xyz.com",
+              "hours": "Mon - Sat : 9:00 AM - 5:00 PM",
+              "form_title": "Send Us a Message",
+              "name_placeholder": "Your Name *",
+              "email_placeholder": "Your Email *",
+              "phone_placeholder": "Your Phone *",
+              "student_placeholder": "Student Name *",
+              "class_placeholder": "Class / Grade *",
+              "message_placeholder": "Your Message *",
+              "inquiry_label": "Inquiry For *",
+              "inquiry_options": ["Admission", "Academics", "Facilities", "General"],
+              "button_text": "Send Message",
+              "success_message": "Thank you. We have received your message and will get back to you shortly."
+            },
+            "admission": {
+              "id": "admission",
+              "title": "Admissions Open for 2025 – 2026",
+              "text": "Give your child the right start for a brighter tomorrow.",
+              "button_text": "Apply Now",
+              "button_href": "#contact"
+            }
+          }
+        }
+      }
+    }
+  }
+}
