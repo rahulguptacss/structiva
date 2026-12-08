@@ -32,7 +32,7 @@ export default function Hero({ data }: { data: HeroSectionData }) {
 
   return (
     <section id={data.id} className="bg-[#f3f7fd]">
-      <div className="relative h-[52dvh] w-full overflow-hidden bg-[#0e4eae] sm:h-[calc(100dvh-128px)]">
+      <div className="relative h-[68dvh] w-full overflow-hidden bg-[#0e4eae] sm:h-[calc(100dvh-112px)]">
         <motion.div
           className="flex h-full w-full"
           animate={{ x: `-${index * 100}%` }}
@@ -70,19 +70,7 @@ export default function Hero({ data }: { data: HeroSectionData }) {
           ))}
         </motion.div>
 
-        <div className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 gap-2">
-          {slides.map((slide, dot) => (
-            <button
-              key={slide.image}
-              type="button"
-              aria-label={slide.image_alt}
-              onClick={() => setIndex(dot)}
-              className={`h-2.5 w-2.5 rounded-full ${dot === index % slides.length ? "bg-white" : "bg-white/55"}`}
-            />
-          ))}
-        </div>
-
-        <svg viewBox="0 0 1440 80" className="absolute bottom-0 left-0 z-10 h-10 w-full text-[#d7ebff] sm:h-14" preserveAspectRatio="none" aria-hidden>
+        <svg viewBox="0 0 1440 80" className="pointer-events-none absolute bottom-0 left-0 z-10 h-10 w-full text-[#d7ebff] sm:h-14" preserveAspectRatio="none" aria-hidden>
           <path fill="currentColor" d="M0 50c220 36 420-28 680-8 180 14 360 28 520 6 90-8 170-20 240-16v48H0z" />
         </svg>
       </div>

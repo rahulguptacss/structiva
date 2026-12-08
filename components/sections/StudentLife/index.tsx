@@ -19,15 +19,15 @@ export default function StudentLife({ data }: { data: LifeSectionData }) {
   const TitleIcon = icons[data.title_icon] ?? Users;
 
   return (
-    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-4 sm:px-6 lg:px-8">
+    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-10 sm:px-6 lg:px-8">
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.4 }}
         transition={{ duration: 0.55, ease }}
-        className="flex w-full flex-col items-center gap-5 rounded-[28px] bg-[#eaf3ff] p-3 sm:p-4 lg:flex-row lg:gap-6 lg:pr-6"
+        className="mx-auto flex w-full max-w-7xl flex-col items-center gap-5 rounded-[28px] bg-[#eaf3ff] p-4 sm:p-5 lg:flex-row lg:gap-6 lg:pr-6"
       >
-        <div className="relative h-44 w-full overflow-hidden rounded-[22px] sm:h-48 lg:h-40 lg:w-[340px] lg:shrink-0">
+        <div className="relative h-56 w-full overflow-hidden rounded-[22px] sm:h-64 lg:h-52 lg:w-[380px] lg:shrink-0">
           <Image src={data.image} alt={data.image_alt} fill className="object-cover" sizes="340px" />
         </div>
 

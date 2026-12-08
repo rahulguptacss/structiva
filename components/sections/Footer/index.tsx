@@ -23,7 +23,7 @@ export default function Footer({ data }: { data: FooterData }) {
 
   return (
     <footer className="bg-[#0c2f6b] text-white">
-      <div className="grid w-full gap-8 px-6 py-10 sm:px-8 lg:grid-cols-[1.1fr_1.4fr_0.9fr] lg:items-center lg:gap-0 lg:px-12">
+      <div className="mx-auto grid w-full max-w-7xl gap-8 px-6 py-14 sm:px-8 lg:grid-cols-[1.1fr_1.4fr_0.9fr] lg:items-center lg:gap-0 lg:px-8">
         <motion.div
           className="flex flex-col gap-4 lg:border-r lg:border-white/25 lg:pr-10"
           initial={{ opacity: 0, y: 16 }}

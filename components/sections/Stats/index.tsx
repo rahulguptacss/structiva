@@ -48,7 +48,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 export default function Stats({ data }: { data: StatsSectionData }) {
   return (
     <section id={data.id} className="w-full bg-[#1d6fe0] text-white">
-      <div className="grid w-full grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid w-full max-w-7xl grid-cols-2 lg:grid-cols-4">
         {data.items.map((item, index) => {
           const Icon = icons[item.icon] ?? GraduationCap;
           return (
@@ -58,7 +58,7 @@ export default function Stats({ data }: { data: StatsSectionData }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.6 }}
               transition={{ duration: 0.45, delay: index * 0.08, ease }}
-              className={`flex items-center justify-center gap-3 px-4 py-5 sm:gap-4 sm:py-6 ${index % 2 === 0 ? "border-r border-white/35" : ""} ${index < 2 ? "border-b border-white/35 lg:border-b-0" : ""} ${index < data.items.length - 1 ? "lg:border-r lg:border-white/35" : ""}`}
+              className={`flex items-center justify-center gap-3 px-4 py-8 sm:gap-4 sm:py-12 ${index % 2 === 0 ? "border-r border-white/35" : ""} ${index < 2 ? "border-b border-white/35 lg:border-b-0" : ""} ${index < data.items.length - 1 ? "lg:border-r lg:border-white/35" : ""}`}
             >
               <Icon className="h-9 w-9 shrink-0 stroke-[1.4] sm:h-11 sm:w-11" />
               <span>

@@ -29,8 +29,8 @@ export default function Gallery({ data }: { data: GallerySectionData }) {
   }, [open, items.length]);
 
   return (
-    <section id={data.id} className="w-full bg-[#f7fbff] py-8">
-      <div className="w-full px-4 sm:px-8 lg:px-12">
+    <section id={data.id} className="w-full bg-[#f7fbff] py-16">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-8 lg:px-8">
         <motion.div
           className="mb-6 flex items-center justify-center gap-4"
           initial={{ opacity: 0, y: 12 }}

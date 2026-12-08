@@ -8,13 +8,13 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Admission({ data }: { data: AdmissionSectionData }) {
   return (
-    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-6 sm:px-6 lg:px-8">
+    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-12 sm:px-6 lg:px-8">
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.6 }}
         transition={{ duration: 0.55, ease }}
-        className="relative flex w-full flex-col items-start gap-4 overflow-hidden rounded-[28px] bg-[#1d6fe0] px-5 py-5 text-white sm:flex-row sm:items-center sm:justify-between sm:rounded-full sm:px-8 sm:py-5"
+        className="relative mx-auto flex w-full max-w-7xl flex-col items-start gap-4 overflow-hidden rounded-[28px] bg-[#1d6fe0] px-5 py-7 text-white sm:flex-row sm:items-center sm:justify-between sm:rounded-full sm:px-8 sm:py-7"
       >
         <span aria-hidden className="pointer-events-none absolute -right-10 -bottom-16 h-40 w-40 rounded-full bg-[#4d90ef]" />
         <div className="relative flex items-center gap-4">

@@ -17,8 +17,8 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Achievements({ data }: { data: AchievementsSectionData }) {
   return (
-    <section id={data.id} className="w-full bg-[#f4f8fd] px-4 py-4 sm:px-6 lg:px-8">
-      <div className="flex w-full flex-col items-center gap-6 rounded-[28px] bg-[#eaf3ff] px-4 py-5 sm:px-6 lg:flex-row lg:gap-0 lg:px-8">
+    <section id={data.id} className="w-full bg-[#f4f8fd] px-4 py-10 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-6 rounded-[28px] bg-[#eaf3ff] px-4 py-8 sm:px-6 lg:flex-row lg:gap-0 lg:px-8 lg:py-10">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}

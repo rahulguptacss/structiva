@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import type { HeaderData } from "../../types";
@@ -11,11 +11,13 @@ export default function Header({ data }: { data: HeaderData }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState(data.links[0]?.href ?? "#home");
+  const hold = useRef<number | null>(null);
 
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 8);
-      const marker = 80;
+      if (hold.current) return;
+      const marker = 120;
       let current = data.links[0]?.href ?? "#home";
       data.links.forEach((link) => {
         const id = link.href.replace("#", "");
@@ -33,6 +35,17 @@ export default function Header({ data }: { data: HeaderData }) {
 
   const go = (href: string) => {
     setOpen(false);
+    setActive(href);
+    if (hold.current) window.clearTimeout(hold.current);
+    hold.current = window.setTimeout(() => {
+      hold.current = null;
+    }, 900);
+    if (href.startsWith("#")) {
+      const next = `${window.location.pathname}${href}`;
+      if (`${window.location.pathname}${window.location.hash}` !== next) {
+        window.history.pushState(null, "", next);
+      }
+    }
     const el = document.getElementById(href.replace("#", ""));
     if (!el) return;
     window.setTimeout(() => {
@@ -48,7 +61,7 @@ export default function Header({ data }: { data: HeaderData }) {
       transition={{ duration: 0.5, ease }}
       className={`sticky top-0 z-50 border-b bg-white text-[#123a86] ${scrolled ? "border-[#e4edf8] shadow-[0_8px_24px_rgba(18,58,134,0.08)]" : "border-transparent"}`}
     >
-      <div className="flex h-[60px] w-full items-center gap-4 px-4 sm:h-[66px] sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-[60px] w-full max-w-7xl items-center gap-4 px-4 sm:h-[66px] sm:px-8 lg:px-8">
         <motion.a
           href="#home"
           onClick={(e) => { e.preventDefault(); go("#home"); }}

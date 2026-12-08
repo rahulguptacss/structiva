@@ -26,8 +26,8 @@ export default function Contact({ data }: { data: ContactSectionData }) {
   ];
 
   return (
-    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-8 sm:px-6 lg:px-8">
-      <div className="grid w-full gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+    <section id={data.id} className="w-full bg-[#f7fbff] px-4 py-16 sm:px-6 lg:px-8">
+      <div className="mx-auto grid w-full max-w-7xl gap-5 lg:grid-cols-[0.9fr_1.1fr]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

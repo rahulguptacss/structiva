@@ -33,8 +33,8 @@ export default function Programs({ data }: { data: ProgramsSectionData }) {
   ];
 
   return (
-    <section className="w-full bg-[#f4f8fd] py-6">
-      <div className="grid w-full gap-4 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+    <section className="w-full bg-[#f4f8fd] py-14">
+      <div className="mx-auto grid w-full max-w-7xl gap-4 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         {cards.map((card, index) => {
           const Icon = icons[card.icon as keyof typeof icons] ?? BookOpen;
           return (
@@ -59,7 +59,7 @@ export default function Programs({ data }: { data: ProgramsSectionData }) {
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>
-              <div className="relative mx-3 mt-1 mb-4 h-44 overflow-hidden rounded-2xl sm:h-52 lg:mx-4 lg:my-5 lg:h-[180px]">
+              <div className="relative mx-3 mt-1 mb-4 h-56 overflow-hidden rounded-2xl sm:h-64 lg:mx-4 lg:my-5 lg:h-[240px]">
                 <Image
                   src={card.image}
                   alt={card.alt}

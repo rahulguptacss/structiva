@@ -9,13 +9,13 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function About({ data }: { data: AboutSectionData }) {
   return (
-    <section id={data.id} className="w-full bg-[#f3f7fd] pt-6 pb-0">
+    <section id={data.id} className="w-full bg-[#f3f7fd] pt-12 pb-4">
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.35 }}
         transition={{ duration: 0.6, ease }}
-        className="relative flex w-full flex-col items-center gap-6 overflow-hidden bg-white px-5 py-6 shadow-[0_10px_30px_rgba(20,70,150,0.08)] sm:px-8 lg:flex-row lg:gap-8 lg:px-12 lg:py-5"
+        className="relative mx-auto flex w-full max-w-7xl flex-col items-center gap-6 overflow-hidden bg-white px-5 py-8 shadow-[0_10px_30px_rgba(20,70,150,0.08)] sm:px-8 lg:flex-row lg:gap-8 lg:px-12 lg:py-12"
       >
         <span aria-hidden className="absolute -left-10 top-6 hidden h-28 w-28 rounded-full bg-[#e7f1ff] lg:block" />
         <div className="relative shrink-0">

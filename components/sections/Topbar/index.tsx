@@ -19,7 +19,7 @@ export default function Topbar({ data }: { data: TopbarData }) {
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
       className="bg-[#0c2f6b] text-white"
     >
-      <div className="flex w-full items-center justify-between gap-3 px-4 py-2 text-xs sm:px-8 sm:text-sm lg:px-12">
+      <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-2 text-xs sm:px-8 sm:text-sm lg:px-8">
         <p className="hidden truncate font-medium sm:block">{data.hours}</p>
         <div className="ml-auto flex items-center gap-3 sm:gap-5">
           <a href={data.phone_href} className="inline-flex shrink-0 items-center gap-1.5 hover:text-[#d7e6ff]">
